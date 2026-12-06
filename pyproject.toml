@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mv2bench"
+version = "0.1.0"
+description = "MV² benchmark toolkit: metric camera poses, task splits, exporters and the common evaluator"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["numpy", "pillow"]
+
+[project.optional-dependencies]
+eval = ["scikit-image>=0.21", "torch", "lpips==0.1.4"]
+check = ["opencv-python"]
+all = ["scikit-image>=0.21", "torch", "lpips==0.1.4", "opencv-python"]
+
+[tool.setuptools.packages.find]
+include = ["mv2bench*"]
