@@ -1,8 +1,11 @@
 # Benchmark release layout
 
+The release lives next to the images in the Hugging Face dataset `sanjay810/mv2-dataset`
+(`<scene>/<folder>/images/`), so one download is both `DATA` and `MV2`.
+
 ```text
 DATA/
-├── RELEASE.json                 format version, source HF dataset + pinned revision, list of scenes
+├── RELEASE.json                 format version, image revision, list of scenes, applied fixes
 ├── metric_scale.json            metres per original dataset unit, per scene
 └── seq1/
     ├── scene.json               metres_per_unit, image size, fps, stream folders/prefixes, frames per stream

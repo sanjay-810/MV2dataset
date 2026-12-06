@@ -76,14 +76,13 @@ pip install -e ".[all]"       # core needs only numpy + pillow; [all] adds sciki
 
 ## 💾 Data
 
-You need two downloads:
+Images and the benchmark release (metric poses, splits, masks, SfM points, depth GT) are in one Hugging Face dataset:
 
-| | What | Where |
-|---|---|---|
-| `MV2` | the images | `huggingface-cli download sanjay810/mv2-dataset --repo-type dataset --local-dir MV2` |
-| `DATA` | the benchmark release: metric poses, splits, masks, SfM points, depth GT (~0.7 GB) | Hugging Face (see [docs/DATA.md](docs/DATA.md)) |
+```bash
+huggingface-cli download sanjay810/mv2-dataset --repo-type dataset --local-dir MV2
+```
 
-The release pins the Hugging Face revision of the images it was built from (`RELEASE.json`).
+Below, `DATA` and `MV2` both refer to this folder. The layout is in [docs/DATA.md](docs/DATA.md).
 
 ## 🚀 Quick start
 
@@ -164,7 +163,6 @@ The Inria 3DGS baseline recipe is in [docs/BASELINE_3DGS.md](docs/BASELINE_3DGS.
 | [DATA.md](docs/DATA.md) | layout of the benchmark release |
 | [ADDING_A_METHOD.md](docs/ADDING_A_METHOD.md) | running NVS, feed-forward / generative and depth models |
 | [BASELINE_3DGS.md](docs/BASELINE_3DGS.md) | how the Inria 3DGS baseline was run |
-| [KNOWN_ISSUES.md](docs/KNOWN_ISSUES.md) | known problems in the data |
 
 ## 🗂️ Repository layout
 
