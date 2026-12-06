@@ -7,7 +7,7 @@ name = "mv2bench"
 version = "0.1.0"
 description = "MV² benchmark toolkit: metric camera poses, task splits, exporters and the common evaluator"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = ["numpy", "pillow"]
 
 [project.optional-dependencies]

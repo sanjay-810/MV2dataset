@@ -8,7 +8,7 @@
 [![Project page](https://img.shields.io/badge/Project-mv2--dataset.github.io-1f7a6d.svg)](https://mv2-dataset.github.io/)
 [![Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-sanjay810%2Fmv2--dataset-ffcc4d.svg)](https://huggingface.co/datasets/sanjay810/mv2-dataset)
 [![Tests](https://github.com/sanjay-810/MV2dataset/actions/workflows/tests.yml/badge.svg)](https://github.com/sanjay-810/MV2dataset/actions/workflows/tests.yml)
-![Python](https://img.shields.io/badge/python-3.9%2B-3776ab.svg?logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/python-3.10%2B-3776ab.svg?logo=python&logoColor=white)
 
 <img src="assets/teaser.jpg" width="100%" alt="The same instant seen by the four MV² cameras (car front, car front-left, scooter, drone) in three scenes">
 
